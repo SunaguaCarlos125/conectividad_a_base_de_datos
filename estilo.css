@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: #eef1f5;
+    padding: 30px;
+    margin: 0;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px 30px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.motor-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #00618a;
+    background: #e1f0f7;
+    border: 1px solid #b3dcec;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #222;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.db-tag {
+    font-size: 12px;
+    background: #0a9b1b;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-weight: normal;
+}
+
+h3 {
+    color: #444;
+    margin-bottom: 8px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+    padding: 12px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #1e1e1e;
+    color: #66ff66;
+    resize: vertical;
+}
+
+textarea::placeholder {
+    color: #6a9955;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px 24px;
+    background: #388d3b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.15s ease-in-out;
+}
+
+button:hover {
+    background: #2d7230;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+    color: #555;
+    background: #f4f6f8;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.resultado {
+    overflow-x: auto;
+}
+
+.msg {
+    padding: 10px;
+    border-radius: 6px;
+    background: #f4f6f8;
+}
+
+.msg.ok {
+    color: #1e7e22;
+    background: #e9f7ea;
+}
+
+.msg.error {
+    color: #b3261e;
+    background: #fbeae9;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 5px;
+    background: white;
+    width: 100%;
+}
+
+th {
+    background: #0a9b1b;
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+.footer {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    font-size: 12px;
+    color: #999;
+    text-align: right;
+}
